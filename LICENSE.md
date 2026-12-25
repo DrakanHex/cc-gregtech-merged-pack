@@ -1,4 +1,5 @@
-FOLLOWING LICENE DOES NOT APPLY TO INCLUDED PROJECTS LOCATED AT cc-Industrialized-1.3.1, computercraft-create-5.0.1, computercraft-greentech-2.0, computercraft-greg-flavored-1.1
+FOLLOWING LICENSE DOES NOT APPLY TO INCLUDED PROJECTS LOCATED AT cc-Industrialized-1.3.1, computercraft-create-5.0.1, computercraft-greentech-2.0, computercraft-greg-flavored-1.1
+
 EACH INCLUDED PROJECT RETAINS OWN ORIGINAL LICENSE DEFINED IN CREDITS.md
 
 Creative Commons Legal Code
